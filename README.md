@@ -17,3 +17,4 @@ Os testes usam apenas o Node.js, sem dependências: `npm test`.
 | Projeto | Pasta |
 |---|---|
 | Pokédex com PokeAPI | [`projeto-pokedex`](./projeto-pokedex) |
+| Currículo Online | [`projeto-portfolio`](./projeto-portfolio) |
