@@ -1,5 +1,7 @@
 # Projeto — Currículo Online
 
+**No ar:** https://filipeds.github.io/DIO-FormacaoJavaScriptDeveloper/projeto-portfolio/
+
 Currículo em HTML, CSS e JavaScript puro. Todo o conteúdo vem de [`data/profile.json`](./data/profile.json): para atualizar, basta editar esse arquivo.
 
 - Seções recolhíveis, montadas a partir dos dados
