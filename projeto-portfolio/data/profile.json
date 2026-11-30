@@ -1,0 +1,31 @@
+{
+  "name": "Filipe Zanin",
+  "photo": "https://github.com/filipeds.png",
+  "job": "Desenvolvedor Salesforce",
+  "location": "Brasil",
+  "links": [
+    { "name": "GitHub", "url": "https://github.com/filipeds" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/filipezanin" },
+    { "name": "Trailhead", "url": "https://www.salesforce.com/trailblazer/fmoraeszanin" }
+  ],
+  "skills": {
+    "Salesforce": ["Apex", "LWC", "Aura", "SOQL", "Flow", "Sales Cloud", "Service Cloud", "B2B Commerce"],
+    "Integrações": ["REST", "SOAP", "Outbound Messages"],
+    "Stack complementar": ["TypeScript", "Node.js", "Java", "Python", "SQL", "Jest", "Git"]
+  },
+  "experience": [
+    {
+      "name": "Desenvolvimento de software",
+      "description": "Mais de cinco anos de desenvolvimento, hoje concentrados na plataforma Salesforce, da lógica de negócio às integrações."
+    }
+  ],
+  "education": [
+    { "name": "Engenharia de Software", "description": "Em andamento." },
+    { "name": "Salesforce Platform Foundations", "description": "Certificação Salesforce." }
+  ],
+  "projects": [
+    { "name": "Formação JavaScript Developer", "url": "https://github.com/filipeds/DIO-FormacaoJavaScriptDeveloper" },
+    { "name": "Formação Node.js Fundamentals", "url": "https://github.com/filipeds/DIO-FormacaoNodeJsFundamentals" },
+    { "name": "Project Cortex", "url": "https://github.com/filipeds/Project-Cortex" }
+  ]
+}
