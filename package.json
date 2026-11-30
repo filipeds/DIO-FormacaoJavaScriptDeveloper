@@ -1,0 +1,7 @@
+{
+  "name": "dio-formacao-javascript-developer",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
