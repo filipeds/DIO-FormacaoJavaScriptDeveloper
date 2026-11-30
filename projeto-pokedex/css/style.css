@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Roboto, system-ui, sans-serif; background: #f6f8fc; color: #222; }
+main { max-width: 960px; margin: 0 auto; padding: 1rem; background: #fff; min-height: 100vh; }
+h1 { margin-bottom: 1rem; }
+ol, ul { list-style: none; }
+#lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .5rem; }
+.cartao, .topo { display: grid; grid-template-columns: 1fr auto; gap: .25rem; align-content: start; width: 100%; padding: 1rem; color: #fff; background: #777; text-transform: capitalize; text-align: left; }
+.cartao { border: 0; border-radius: 1rem; cursor: pointer; font: inherit; height: 100%; }
+.numero { grid-column: 1 / -1; text-align: right; opacity: .7; font-size: .75rem; }
+.nome { grid-column: 1 / -1; font-weight: 700; font-size: 1rem; }
+.tipos { display: flex; flex-direction: column; gap: .25rem; align-self: center; }
+.tipos li { background: rgb(255 255 255 / .3); border-radius: 1rem; padding: .2rem .6rem; font-size: .7rem; text-align: center; }
+img { width: 100%; max-width: 80px; justify-self: end; }
+#carregar, .fechar { display: block; margin: 1rem auto; padding: .6rem 1.4rem; border: 0; border-radius: .5rem; background: #6c79db; color: #fff; cursor: pointer; }
+#carregar[hidden] { display: none; }
+#aviso { text-align: center; margin-top: 1rem; }
+dialog { margin: auto; width: min(360px, 92vw); border: 0; border-radius: 1rem; }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
+.topo img { max-width: 150px; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; padding: 1rem; }
+dt { color: #666; text-transform: capitalize; }
+.normal { background: #8a8b5c; } .fire { background: #e85a5a; } .water { background: #5880e0; }
+.grass { background: #3e9e66; } .electric { background: #b89000; } .ice { background: #4a9c9c; }
+.fighting { background: #c03028; } .poison { background: #a040a0; } .ground { background: #a0803a; }
+.flying { background: #7c68c6; } .psychic { background: #d83e6c; } .bug { background: #7f8b14; }
+.rock { background: #8c7c28; } .ghost { background: #705898; } .dark { background: #5a4a40; }
+.dragon { background: #7038f8; } .steel { background: #70708c; } .fairy { background: #c0608a; }
